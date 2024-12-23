@@ -1,1 +1,1 @@
-In the [FreeCAD]() folder you find the design files (FreeCAD). 
+In the [FreeCAD](https://github.com/MetalWorkerTools/ServoKnob/tree/main/FreeCAD) folder you find the FreeCAD design files.
