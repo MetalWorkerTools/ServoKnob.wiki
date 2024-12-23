@@ -1,0 +1,2 @@
+The [Firmware](https://github.com/MetalWorkerTools/ServoKnob/tree/main/Firmware) is written in C++ using Visual Studio Code and PlatformIO. To upload and/or debug, you only need an USB cable.
+After you installed Visual Studio Code and the PlatformIO extension, you can open the folder containing the firmware. PIO will then download all required software packages to build and upload the firmware. This may take some time. Wait until PIO has completed downloading and installing all packages before building and/or uploading the software.
