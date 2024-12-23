@@ -1,0 +1,1 @@
+In the [FreeCAD]() folder you find the design files (FreeCAD). 
